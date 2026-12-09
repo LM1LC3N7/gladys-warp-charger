@@ -28,8 +28,7 @@ read and write bounded in time and size, one request at a time, a stop that
 is never held back, commands behind an option, no WebSocket, no firmware
 update, no NFC, no other topic.
 
-Tinkerforge and WARP are trademarks of their owner. This project is not
-affiliated with, endorsed by or supported by Tinkerforge GmbH.
+Tinkerforge is a trademark of Tinkerforge GmbH. WARP and its logo are trademarks of Tinkerforge GmbH. This integration is unofficial and is not affiliated with Tinkerforge GmbH, nor endorsed or sponsored by it.
 
 The license of HomeAssistant-Tinkerforge-Warp-Wallbox-Custom-Component, in full:
 

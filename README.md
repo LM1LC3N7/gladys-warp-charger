@@ -6,8 +6,9 @@ local HTTP API: state, connector and charging state, vehicle plugged in,
 power, current allowed, energy of the session, energy index (behind a
 plausibility guard), charge mode; a stop held back by no option, read,
 command nor pause; start and the charging current behind an off-by-default
-option. **Never tested with a real charger. Not affiliated with
-Tinkerforge.**
+option. **Never tested with a real charger.**
+
+WARP and its logo are trademarks of Tinkerforge GmbH. This integration is unofficial and is not affiliated with Tinkerforge GmbH, nor endorsed or sponsored by it.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

@@ -4,7 +4,10 @@ Shows your **Tinkerforge WARP** charger (WARP1, WARP2, WARP3 or WARP4,
 firmware 2.x) in Gladys through its **local HTTP API**: no cloud, no account,
 straight on your network.
 
-> **Never tested with a real charger.** Not affiliated with Tinkerforge.
+> **Never tested with a real charger.**
+>
+> WARP and its logo are trademarks of Tinkerforge GmbH. This integration is unofficial and is not affiliated with Tinkerforge GmbH, nor endorsed or sponsored by it.
+>
 > The integration follows the official documentation of the API
 > (docs.warp-charger.com) and the Home Assistant integration
 > HomeAssistant-Tinkerforge-Warp-Wallbox-Custom-Component. A firmware update

@@ -165,3 +165,4 @@ up to date at the end of every milestone.
   Digest refusal, lane abort, identity, credentials per address...), all
   killed by the tests. One duplicate abort of the line at the stop click was
   removed (the lane aborts the holder when the stop asks for it).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = header image of https://www.warp-charger.com (static/images/warp-logo.svg, white, unmodified, on a dark card); no press kit; https://www.tinkerforge.com/en/home/legal_info/ and /terms_and_conditions/ only have a general copyright clause (product names and logos are property of the producer, no rule against nominative use). Owner read: Tinkerforge GmbH (footer "Copyright © 2026 Tinkerforge GmbH").

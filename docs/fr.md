@@ -4,7 +4,10 @@ Affiche votre borne de recharge **Tinkerforge WARP** (WARP1, WARP2, WARP3 ou
 WARP4, firmware 2.x) dans Gladys par son **API HTTP locale** : sans cloud,
 sans compte, directement sur votre réseau.
 
-> **Jamais testé avec une vraie borne.** Sans lien avec Tinkerforge.
+> **Jamais testé avec une vraie borne.**
+>
+> WARP et son logo sont des marques de Tinkerforge GmbH. Cette intégration est non officielle, sans lien avec Tinkerforge GmbH ni approuvée par Tinkerforge GmbH.
+>
 > L'intégration suit la documentation officielle de l'API
 > (docs.warp-charger.com) et l'intégration Home Assistant
 > HomeAssistant-Tinkerforge-Warp-Wallbox-Custom-Component. Une mise à jour du
